@@ -1,3 +1,11 @@
+C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.csproj.AssemblyReference.cache
+C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.AssemblyInfoInputs.cache
+C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.AssemblyInfo.cs
+C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.csproj.CoreCompileInputs.cache
+C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.sourcelink.json
 C:\AdventureGraphQL\AdventureGraphQL.Api\bin\Debug\net10.0\appsettings.Development.json
 C:\AdventureGraphQL\AdventureGraphQL.Api\bin\Debug\net10.0\appsettings.json
 C:\AdventureGraphQL\AdventureGraphQL.Api\bin\Debug\net10.0\AdventureGraphQL.Api.staticwebassets.endpoints.json
@@ -184,13 +192,6 @@ C:\AdventureGraphQL\AdventureGraphQL.Api\bin\Debug\net10.0\runtimes\win\lib\net9
 C:\AdventureGraphQL\AdventureGraphQL.Api\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
 C:\AdventureGraphQL\AdventureGraphQL.Api\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
 C:\AdventureGraphQL\AdventureGraphQL.Api\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
-C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.csproj.AssemblyReference.cache
-C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
-C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.GeneratedMSBuildEditorConfig.editorconfig
-C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.AssemblyInfoInputs.cache
-C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.AssemblyInfo.cs
-C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.csproj.CoreCompileInputs.cache
-C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.MvcApplicationPartsAssemblyInfo.cache
 C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
