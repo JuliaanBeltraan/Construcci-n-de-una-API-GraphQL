@@ -1,6 +1,5 @@
 using AdventureGraphQL.Api.Data;
 using AdventureGraphQL.Api.Data.Entities;
-using HotChocolate;
 using HotChocolate.Subscriptions;
 
 public class Mutation
@@ -8,23 +7,34 @@ public class Mutation
     public async Task<AddProductPayload> AddProductAsync(
         AddProductInput input,
         AdventureWorksContext context,
-        [Service] ITopicEventSender sender,
+        ITopicEventSender sender,
         CancellationToken ct)
     {
-        // Validación de reglas de negocio
         if (input.ListPrice < 0)
         {
-            throw new GraphQLException("El precio no puede ser negativo.");
+            throw new Exception("El precio no puede ser negativo.");
         }
 
         var product = new Product
         {
             Name = input.Name,
             ProductNumber = input.ProductNumber,
+
+            // Valores requeridos por AdventureWorks
+            MakeFlag = true,
+            FinishedGoodsFlag = true,
+
+            SafetyStockLevel = 1000,
+            ReorderPoint = 750,
+
+            StandardCost = 1m,
             ListPrice = input.ListPrice,
-            ProductSubcategoryID = input.ProductSubcategoryId,
+
+            DaysToManufacture = 0,
+
             SellStartDate = DateTime.UtcNow,
             ModifiedDate = DateTime.UtcNow,
+
             rowguid = Guid.NewGuid()
         };
 
@@ -45,7 +55,6 @@ public class Mutation
         return payload;
     }
 
-
     public async Task<Product> UpdatePriceAsync(
         int id,
         decimal newPrice,
@@ -58,7 +67,7 @@ public class Mutation
 
         if (product is null)
         {
-            throw new ProductNotFoundException(id);
+            throw new Exception($"No existe el producto con id {id}");
         }
 
         product.ListPrice = newPrice;
@@ -67,12 +76,4 @@ public class Mutation
 
         return product;
     }
-
-    public class ProductNotFoundException : Exception
-{
-    public ProductNotFoundException(int id)
-        : base($"No existe el producto con id {id}.")
-    {
-    }
-}
 }

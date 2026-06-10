@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AdventureGraphQL.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6fbcdeaa548a48d3b9034228637a700552e2473")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5c2da244011ce30f82a5587ea39924ee728e0f6")]
 [assembly: System.Reflection.AssemblyProductAttribute("AdventureGraphQL.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AdventureGraphQL.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
